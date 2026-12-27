@@ -31,11 +31,15 @@ Apple Maps limits an app to 50 route lookups a minute, so the app paces its requ
 
 You need a Mac with Xcode and an iPhone or simulator on iOS 17 or later. Open `CafeWalk.xcodeproj`, choose a device and press Run. For a real iPhone, first pick your own team under **Signing & Capabilities**.
 
-## Limits
+## Future improvements
 
-- It doesn't check opening hours, ice, lighting or construction.
-- Walking times assume 4.5 km/h and don't include time at the café.
-- Café results depend on what Apple Maps lists nearby.
+The app doesn't do these yet. I plan to add them:
+
+- Check that the café is open before suggesting it.
+- Watch out for ice, poor lighting and construction along the route.
+- Let you set your own walking pace. Right now it assumes 4.5 km/h.
+- Include time to order and enjoy your drink.
+- Find cafés that Apple Maps doesn't list.
 
 ## Privacy
 
