@@ -8,7 +8,7 @@ An iPhone app for study breaks. Say how long you have, and it plans a walk that 
 
 ## Why I made it
 
-As a computing science student, two things get me through study breaks: a walk around the city to decompress, and a fun drink. I wanted one app that could plan both in the time I have.
+As a computing science student, two things get me through study breaks: a walk around the city to decompress and a fun drink. I wanted one app that could plan both in the time I have.
 
 ## What it does
 
