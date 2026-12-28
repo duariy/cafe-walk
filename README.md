@@ -1,10 +1,10 @@
 # Café Walk
 
-An iPhone app for study breaks. Say how long you have, and it plans a walk that stops at a café and brings you back to where you started.
+An iPhone app for study breaks. Say how long you have and it plans a walk that stops at a café and brings you back to where you started.
 
 <img src="demo.gif" width="300" alt="Planning a 30 minute walk in Café Walk, then switching to 45 and 60 minutes. Each time, the app lists three routes past different cafés and draws them on the map.">
 
-*Waiting time is cut from this recording.*
+
 
 ## Why I made it
 
